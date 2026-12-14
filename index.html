@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blumer Demo House — Calgary/Airdrie 2-Storey Family Home</title>
+  <style>
+    :root {
+      --cream: #F3EEE6;
+      --ink: #1E1B18;
+      --copper: #B8692F;
+      --cream-rgb: 243, 238, 230;
+      --ink-rgb: 30, 27, 24;
+      --copper-rgb: 184, 105, 47;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    header {
+      background: var(--ink);
+      color: var(--cream);
+      padding: 3rem 2rem;
+      text-align: center;
+    }
+    header h1 {
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+    header .subtitle {
+      font-size: clamp(1rem, 2.5vw, 1.25rem);
+      opacity: 0.8;
+      color: var(--copper);
+      font-weight: 500;
+    }
+    header .meta {
+      margin-top: 1rem;
+      font-size: 0.9rem;
+      opacity: 0.7;
+    }
+    main { max-width: 1200px; margin: 0 auto; padding: 3rem 2rem; }
+    .section { margin-bottom: 4rem; }
+    .section-title {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--copper);
+      display: inline-block;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .card:hover { transform: translateY(-4px); box-shadow: 0 8px 30px rgba(0,0,0,0.12); }
+    .card img, .card video { width: 100%; height: auto; display: block; background: var(--cream); }
+    .card video { max-height: 500px; }
+    .card-body { padding: 1.25rem; }
+    .card-title { font-size: 1.1rem; font-weight: 600; margin-bottom: 0.5rem; color: var(--ink); }
+    .card-desc { font-size: 0.9rem; color: var(--ink); opacity: 0.7; }
+    .badge {
+      display: inline-block;
+      background: var(--copper);
+      color: white;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+    }
+    .specs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1rem;
+      margin-top: 2rem;
+      padding: 1.5rem;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+    .spec { text-align: center; }
+    .spec-value { font-size: 2rem; font-weight: 700; color: var(--copper); line-height: 1.2; }
+    .spec-label { font-size: 0.85rem; color: var(--ink); opacity: 0.7; margin-top: 0.25rem; }
+    footer {
+      text-align: center;
+      padding: 3rem 2rem;
+      color: var(--ink);
+      opacity: 0.6;
+      font-size: 0.9rem;
+      border-top: 1px solid rgba(0,0,0,0.05);
+      margin-top: 2rem;
+    }
+    @media (max-width: 600px) {
+      header { padding: 2rem 1rem; }
+      main { padding: 2rem 1rem; }
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Blumer Demo House</h1>
+    <p class="subtitle">Calgary/Airdrie 2-Storey Family Home</p>
+    <p class="meta">Modern Prairie · ~2,200 sq ft · 4 Bed · 2.5 Bath · Double Garage · Optional Basement Suite</p>
+  </header>
+
+  <main>
+    <section class="section">
+      <h2 class="section-title">3D Renders</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="exterior_hero.png" alt="Exterior hero view" loading="lazy">
+          <div class="card-body">
+            <span class="badge">Exterior</span>
+            <h3 class="card-title">Front Perspective</h3>
+            <p class="card-desc">Hero view showing double garage, entry, and great room windows</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="exterior_rear.png" alt="Exterior rear view" loading="lazy">
+          <div class="card-body">
+            <span class="badge">Exterior</span>
+            <h3 class="card-title">Rear Perspective</h3>
+            <p class="card-desc">Backyard view with patio slider and upper floor windows</p>
+          </div>
+        </article>
+        <article class="card">
+          <video src="exterior_flyaround.mp4" controls muted loop playsinline preload="metadata" poster="exterior_hero.png"></video>
+          <div class="card-body">
+            <span class="badge">Animation</span>
+            <h3 class="card-title">Exterior Fly-Around (10s)</h3>
+            <p class="card-desc">360° orbit at 30fps, 1080×1920 vertical format</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Interior Views</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="interior_greatroom.png" alt="Great room interior" loading="lazy">
+          <div class="card-body">
+            <span class="badge">Interior</span>
+            <h3 class="card-title">Great Room</h3>
+            <p class="card-desc">Open-concept kitchen/dining/living with vaulted ceiling</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="interior_entry.png" alt="Entry/mudroom interior" loading="lazy">
+          <div class="card-body">
+            <span class="badge">Interior</span>
+            <h3 class="card-title">Entry & Mudroom</h3>
+            <p class="card-desc">Transition from garage with powder room and laundry access</p>
+          </div>
+        </article>
+        <article class="card">
+          <video src="interior_walk.mp4" controls muted loop playsinline preload="metadata" poster="interior_greatroom.png"></video>
+          <div class="card-body">
+            <span class="badge">Animation</span>
+            <h3 class="card-title">Interior Walk-Through (10s)</h3>
+            <p class="card-desc">Path from great room through entry to garage view</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Floor Plans (SVG)</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="main.svg" alt="Main floor plan" loading="lazy">
+          <div class="card-body">
+            <span class="badge">Main</span>
+            <h3 class="card-title">Main Floor</h3>
+            <p class="card-desc">Garage, entry/mudroom, powder, laundry, great room</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="upper.svg" alt="Upper floor plan" loading="lazy">
+          <div class="card-body">
+            <span class="badge">Upper</span>
+            <h3 class="card-title">Upper Floor</h3>
+            <p class="card-desc">4 bedrooms, primary suite with WIC & bath, hall bath</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="basement.svg" alt="Basement floor plan" loading="lazy">
+          <div class="card-body">
+            <span class="badge">Basement</span>
+            <h3 class="card-title">Basement (Optional Suite)</h3>
+            <p class="card-desc">Rec room, bedroom, bath, kitchenette, storage/mechanical</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="specs">
+      <div class="spec">
+        <div class="spec-value">2,200</div>
+        <div class="spec-label">Total Sq Ft</div>
+      </div>
+      <div class="spec">
+        <div class="spec-value">4</div>
+        <div class="spec-label">Bedrooms</div>
+      </div>
+      <div class="spec">
+        <div class="spec-value">2.5</div>
+        <div class="spec-label">Bathrooms</div>
+      </div>
+      <div class="spec">
+        <div class="spec-value">2</div>
+        <div class="spec-label">Car Garage</div>
+      </div>
+      <div class="spec">
+        <div class="spec-value">3</div>
+        <div class="spec-label">Levels</div>
+      </div>
+      <div class="spec">
+        <div class="spec-value">10</div>
+        <div class="spec-label">Main Ceiling (ft)</div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    Built for Steve Blumer Marketing (CB) · Generated with Blender 4.3 & Python · Blumer Brand Colors: Cream #F3EEE6, Ink #1E1B18, Copper #B8692F
+  </footer>
+</body>
+</html>

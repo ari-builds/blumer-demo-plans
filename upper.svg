@@ -1,0 +1,92 @@
+<svg width="840" height="660" viewBox="0 0 840 660" xmlns="http://www.w3.org/2000/svg">
+<rect width="100%" height="100%" fill="#F3EEE6" />
+<line x1="0" y1="0" x2="0" y2="660" stroke="#E8E0D0" stroke-width="0.5" stroke-dasharray="2,4" />
+<line x1="80" y1="0" x2="80" y2="660" stroke="#E8E0D0" stroke-width="0.5" stroke-dasharray="2,4" />
+<line x1="160" y1="0" x2="160" y2="660" stroke="#E8E0D0" stroke-width="0.5" stroke-dasharray="2,4" />
+<line x1="240" y1="0" x2="240" y2="660" stroke="#E8E0D0" stroke-width="0.5" stroke-dasharray="2,4" />
+<line x1="320" y1="0" x2="320" y2="660" stroke="#E8E0D0" stroke-width="0.5" stroke-dasharray="2,4" />
+<line x1="400" y1="0" x2="400" y2="660" stroke="#E8E0D0" stroke-width="0.5" stroke-dasharray="2,4" />
+<line x1="480" y1="0" x2="480" y2="660" stroke="#E8E0D0" stroke-width="0.5" stroke-dasharray="2,4" />
+<line x1="560" y1="0" x2="560" y2="660" stroke="#E8E0D0" stroke-width="0.5" stroke-dasharray="2,4" />
+<line x1="640" y1="0" x2="640" y2="660" stroke="#E8E0D0" stroke-width="0.5" stroke-dasharray="2,4" />
+<line x1="720" y1="0" x2="720" y2="660" stroke="#E8E0D0" stroke-width="0.5" stroke-dasharray="2,4" />
+<line x1="800" y1="0" x2="800" y2="660" stroke="#E8E0D0" stroke-width="0.5" stroke-dasharray="2,4" />
+<line x1="0" y1="0" x2="840" y2="0" stroke="#E8E0D0" stroke-width="0.5" stroke-dasharray="2,4" />
+<line x1="0" y1="80" x2="840" y2="80" stroke="#E8E0D0" stroke-width="0.5" stroke-dasharray="2,4" />
+<line x1="0" y1="160" x2="840" y2="160" stroke="#E8E0D0" stroke-width="0.5" stroke-dasharray="2,4" />
+<line x1="0" y1="240" x2="840" y2="240" stroke="#E8E0D0" stroke-width="0.5" stroke-dasharray="2,4" />
+<line x1="0" y1="320" x2="840" y2="320" stroke="#E8E0D0" stroke-width="0.5" stroke-dasharray="2,4" />
+<line x1="0" y1="400" x2="840" y2="400" stroke="#E8E0D0" stroke-width="0.5" stroke-dasharray="2,4" />
+<line x1="0" y1="480" x2="840" y2="480" stroke="#E8E0D0" stroke-width="0.5" stroke-dasharray="2,4" />
+<line x1="0" y1="560" x2="840" y2="560" stroke="#E8E0D0" stroke-width="0.5" stroke-dasharray="2,4" />
+<line x1="0" y1="640" x2="840" y2="640" stroke="#E8E0D0" stroke-width="0.5" stroke-dasharray="2,4" />
+<rect x="40" y="40" width="280" height="320" fill="#F3EEE6" stroke="none" />
+<rect x="40" y="40" width="280" height="320" fill="none" stroke="#1E1B18" stroke-width="2.5" />
+<line x1="120" y1="39" x2="180" y2="39" stroke="#4A90D9" stroke-width="2.5" stroke-linecap="round" fill="none" stroke_width="1.5" />
+<line x1="120" y1="40" x2="180" y2="40" stroke="#4A90D9" stroke-width="2.5" stroke-linecap="round" fill="none" stroke_width="0.5" />
+<line x1="260" y1="39" x2="320" y2="39" stroke="#4A90D9" stroke-width="2.5" stroke-linecap="round" fill="none" stroke_width="1.5" />
+<line x1="260" y1="40" x2="320" y2="40" stroke="#4A90D9" stroke-width="2.5" stroke-linecap="round" fill="none" stroke_width="0.5" />
+<rect x="105.5" y="182.0" width="149" height="36" fill="rgba(243, 238, 230, 0.9)" stroke="#B8692F" stroke-width="0.5" rx="4" ry="4" />
+<text x="180.0" y="198.0" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#1E1B18">Primary Bedroom</text>
+<text x="180.0" y="212.0" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="normal" fill="#6B5B4F">14′×16′ (224 sq ft)</text>
+<rect x="320" y="220" width="160" height="200" fill="#F3EEE6" stroke="none" />
+<rect x="320" y="220" width="160" height="200" fill="none" stroke="#1E1B18" stroke-width="2.5" />
+<line x1="319" y1="460" x2="319" y2="540" stroke="#4A90D9" stroke-width="2.5" stroke-linecap="round" fill="none" stroke_width="1.5" />
+<line x1="320" y1="460" x2="320" y2="540" stroke="#4A90D9" stroke-width="2.5" stroke-linecap="round" fill="none" stroke_width="0.5" />
+<rect x="332.5" y="302.0" width="135" height="36" fill="rgba(243, 238, 230, 0.9)" stroke="#B8692F" stroke-width="0.5" rx="4" ry="4" />
+<text x="400.0" y="318.0" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#1E1B18">Primary Bath</text>
+<text x="400.0" y="332.0" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="normal" fill="#6B5B4F">8′×10′ (80 sq ft)</text>
+<rect x="40" y="380" width="220" height="240" fill="#F3EEE6" stroke="none" />
+<rect x="40" y="380" width="220" height="240" fill="none" stroke="#1E1B18" stroke-width="2.5" />
+<line x1="100" y1="621" x2="160" y2="621" stroke="#4A90D9" stroke-width="2.5" stroke-linecap="round" fill="none" stroke_width="1.5" />
+<line x1="100" y1="620" x2="160" y2="620" stroke="#4A90D9" stroke-width="2.5" stroke-linecap="round" fill="none" stroke_width="0.5" />
+<rect x="75.5" y="482.0" width="149" height="36" fill="rgba(243, 238, 230, 0.9)" stroke="#B8692F" stroke-width="0.5" rx="4" ry="4" />
+<text x="150.0" y="498.0" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#1E1B18">Bedroom 2</text>
+<text x="150.0" y="512.0" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="normal" fill="#6B5B4F">11′×12′ (132 sq ft)</text>
+<rect x="280" y="40" width="220" height="240" fill="#F3EEE6" stroke="none" />
+<rect x="280" y="40" width="220" height="240" fill="none" stroke="#1E1B18" stroke-width="2.5" />
+<line x1="279" y1="120" x2="279" y2="220" stroke="#4A90D9" stroke-width="2.5" stroke-linecap="round" fill="none" stroke_width="1.5" />
+<line x1="280" y1="120" x2="280" y2="220" stroke="#4A90D9" stroke-width="2.5" stroke-linecap="round" fill="none" stroke_width="0.5" />
+<rect x="315.5" y="142.0" width="149" height="36" fill="rgba(243, 238, 230, 0.9)" stroke="#B8692F" stroke-width="0.5" rx="4" ry="4" />
+<text x="390.0" y="158.0" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#1E1B18">Bedroom 3</text>
+<text x="390.0" y="172.0" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="normal" fill="#6B5B4F">11′×12′ (132 sq ft)</text>
+<rect x="280" y="300" width="200" height="220" fill="#F3EEE6" stroke="none" />
+<rect x="280" y="300" width="200" height="220" fill="none" stroke="#1E1B18" stroke-width="2.5" />
+<line x1="279" y1="620" x2="279" y2="720" stroke="#4A90D9" stroke-width="2.5" stroke-linecap="round" fill="none" stroke_width="1.5" />
+<line x1="280" y1="620" x2="280" y2="720" stroke="#4A90D9" stroke-width="2.5" stroke-linecap="round" fill="none" stroke_width="0.5" />
+<rect x="305.5" y="392.0" width="149" height="36" fill="rgba(243, 238, 230, 0.9)" stroke="#B8692F" stroke-width="0.5" rx="4" ry="4" />
+<text x="380.0" y="408.0" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#1E1B18">Bedroom 4</text>
+<text x="380.0" y="422.0" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="normal" fill="#6B5B4F">10′×11′ (110 sq ft)</text>
+<rect x="500" y="40" width="160" height="180" fill="#F3EEE6" stroke="none" />
+<rect x="500" y="40" width="160" height="180" fill="none" stroke="#1E1B18" stroke-width="2.5" />
+<line x1="499" y1="100" x2="499" y2="180" stroke="#4A90D9" stroke-width="2.5" stroke-linecap="round" fill="none" stroke_width="1.5" />
+<line x1="500" y1="100" x2="500" y2="180" stroke="#4A90D9" stroke-width="2.5" stroke-linecap="round" fill="none" stroke_width="0.5" />
+<rect x="516.0" y="112.0" width="128" height="36" fill="rgba(243, 238, 230, 0.9)" stroke="#B8692F" stroke-width="0.5" rx="4" ry="4" />
+<text x="580.0" y="128.0" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#1E1B18">Hall Bath</text>
+<text x="580.0" y="142.0" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="normal" fill="#6B5B4F">8′×9′ (72 sq ft)</text>
+<rect x="500" y="240" width="300" height="360" fill="#F3EEE6" stroke="none" />
+<rect x="500" y="240" width="300" height="360" fill="none" stroke="#1E1B18" stroke-width="2.5" />
+<rect x="575.5" y="402.0" width="149" height="36" fill="rgba(243, 238, 230, 0.9)" stroke="#B8692F" stroke-width="0.5" rx="4" ry="4" />
+<text x="650.0" y="418.0" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" fill="#1E1B18">Hallway / Stairs</text>
+<text x="650.0" y="432.0" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="normal" fill="#6B5B4F">15′×18′ (270 sq ft)</text>
+<path d="M 120.0 360 A 25.0 25.0 0 0 0 170.0 360" stroke="#B8692F" stroke-width="1.5" fill="none" />
+<path d="M 480 460.0 A 25.0 25.0 0 0 0 480 510.0" stroke="#B8692F" stroke-width="1.5" fill="none" />
+<path d="M 120.0 380 A 25.0 25.0 0 0 1 170.0 380" stroke="#B8692F" stroke-width="1.5" fill="none" />
+<path d="M 600.0 280 A 25.0 25.0 0 0 0 650.0 280" stroke="#B8692F" stroke-width="1.5" fill="none" />
+<path d="M 600.0 300 A 25.0 25.0 0 0 1 650.0 300" stroke="#B8692F" stroke-width="1.5" fill="none" />
+<path d="M 660 120.0 A 25.0 25.0 0 0 0 660 170.0" stroke="#B8692F" stroke-width="1.5" fill="none" />
+<rect x="740" y="280" width="60" height="200" fill="#F3EEE6" stroke="#1E1B18" stroke-width="1" />
+<line x1="740" y1="280.0" x2="800" y2="280.0" stroke="#1E1B18" stroke-width="0.5" />
+<line x1="740" y1="313.3333333333333" x2="800" y2="313.3333333333333" stroke="#1E1B18" stroke-width="0.5" />
+<line x1="740" y1="346.6666666666667" x2="800" y2="346.6666666666667" stroke="#1E1B18" stroke-width="0.5" />
+<line x1="740" y1="380.0" x2="800" y2="380.0" stroke="#1E1B18" stroke-width="0.5" />
+<line x1="740" y1="413.33333333333337" x2="800" y2="413.33333333333337" stroke="#1E1B18" stroke-width="0.5" />
+<line x1="740" y1="446.66666666666663" x2="800" y2="446.66666666666663" stroke="#1E1B18" stroke-width="0.5" />
+<text x="770.0" y="384.0" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="8" fill="#1E1B18" font-weight="bold">DN</text>
+<text x="420.0" y="30" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" fill="#1E1B18">Upper Floor</text>
+<line x1="40" y1="640" x2="240" y2="640" stroke="#1E1B18" stroke-width="2" />
+<text x="40" y="635" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#1E1B18">0</text>
+<text x="240" y="635" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#1E1B18">10′</text>
+<polygon points="800,55 810,55 805,40" fill="#B8692F" />
+<text x="805" y="70" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#1E1B18">N</text>
+</svg>
